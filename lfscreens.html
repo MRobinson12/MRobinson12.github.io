@@ -3,7 +3,7 @@
   body {
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-image: url(LincsFurs/FlagLogo.png);
+    background-image: url(LincsFurs/schedule.jpg);
     background-size: cover;
   }
   p {
@@ -24,31 +24,57 @@
 
     <script>
       let i = 0 
-      let p = 5 /* Image Count */
+      let p = 23 /* Image Count */
       window.onload = function () {
       // Array of Images
       var backgroundImg=[/* Schedule of the Day */
-                        "LincsFurs/schedule.png"
-
-                        /* LincsFurs Logo */
-                        ,"LincsFurs/flaglogo.png"
+                        "LincsFurs/schedule.jpg"
 
                         /* Dates and Info of Next Meet */ 
 
-                        /* Featured Suiter (3) */
-                        ,"LincsFurs/photo1.jpg"
-                        ,"LincsFurs/photo2.jpg"
-                        ,"LincsFurs/photo3.jpg"
+                        /* LincsFurs Over The Year */
+                        ,"LincsFurs/1.jpg"
+                        ,"LincsFurs/2.jpg"
+                        ,"LincsFurs/3.jpg"
+                        ,"LincsFurs/4.jpg"
+                        ,"LincsFurs/5.jpg"
 
-                        /* QR Codes - Socials - Link Tree - Featured Peeps Details */
+                        /* Rules Break */
+                        ,"LincsFurs/info.jpg"
+
+                        /* LincsFurs Over The Year */
+                        ,"LincsFurs/6.jpg"
+                        ,"LincsFurs/7.jpg"
+                        ,"LincsFurs/8.jpg"
+                        ,"LincsFurs/9.jpg"
+                        ,"LincsFurs/10.jpg"
+
+                        /* Photos Link Break */
+                        ,"LincsFurs/photos.jpg"
+
+                        /* LincsFurs Over The Year */
+                        ,"LincsFurs/11.jpg"
+                        ,"LincsFurs/12.jpg"
+                        ,"LincsFurs/13.jpg"
+                        ,"LincsFurs/14.jpg"
+                        ,"LincsFurs/15.jpg"
+
+                        /*Insert Break here */
+
+                        ,"LincsFurs/16.jpg"
+                        ,"LincsFurs/17.jpg"
+                        ,"LincsFurs/18.jpg"
+                        ,"LincsFurs/19.jpg"
+                        ,"LincsFurs/20.jpg"
+                      
 
                         /* Walk Soon Warning - Check Time - Needs to be at end of array!*/ 
                         ,"LincsFurs/walkreminder.jpg"
                         ]
 
-      setInterval(changeImage, 8000);
+      setInterval(changeImage, 5000);
         function changeImage() {   
-          walkreminder()
+          
           i = Math.floor((i + 1) % p /* Set to array Number! */);
           console.log(i);
           document.body.style.backgroundImage = "url('"+backgroundImg[i]+"')";
