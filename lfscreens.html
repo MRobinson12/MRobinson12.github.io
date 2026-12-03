@@ -23,61 +23,80 @@
   <body>
 
     <script>
-      let i = 0 
-      let p = 23 /* Image Count */
+      var i = 0 
+      var p = 26 /* Image Count - Not Including Walk Image! */
+      
       window.onload = function () {
-      // Array of Images
-      var backgroundImg=[/* Schedule of the Day */
-                        "LincsFurs/schedule.jpg"
+        // Array of Images
+        var backgroundImg=[/* Schedule of the Day */
+                          "LincsFurs/schedule.jpg"
 
-                        /* Dates and Info of Next Meet */ 
+                          /* Dates and Info of Next Meet */ 
 
-                        /* LincsFurs Over The Year */
-                        ,"LincsFurs/1.jpg"
-                        ,"LincsFurs/2.jpg"
-                        ,"LincsFurs/3.jpg"
-                        ,"LincsFurs/4.jpg"
-                        ,"LincsFurs/5.jpg"
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/1.jpg"
+                          ,"LincsFurs/2.jpg"
+                          ,"LincsFurs/3.jpg"
 
-                        /* Rules Break */
-                        ,"LincsFurs/info.jpg"
+                          /* Ad Time */
+                          ,"LincsFurs/rad1.jpg"
 
-                        /* LincsFurs Over The Year */
-                        ,"LincsFurs/6.jpg"
-                        ,"LincsFurs/7.jpg"
-                        ,"LincsFurs/8.jpg"
-                        ,"LincsFurs/9.jpg"
-                        ,"LincsFurs/10.jpg"
+                          ,"LincsFurs/4.jpg"
+                          ,"LincsFurs/5.jpg"
 
-                        /* Photos Link Break */
-                        ,"LincsFurs/photos.jpg"
+                          /* Rules Break */
+                          ,"LincsFurs/info.jpg"
 
-                        /* LincsFurs Over The Year */
-                        ,"LincsFurs/11.jpg"
-                        ,"LincsFurs/12.jpg"
-                        ,"LincsFurs/13.jpg"
-                        ,"LincsFurs/14.jpg"
-                        ,"LincsFurs/15.jpg"
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/6.jpg"
+                          ,"LincsFurs/7.jpg"
+                          ,"LincsFurs/8.jpg"
 
-                        /*Insert Break here */
 
-                        ,"LincsFurs/16.jpg"
-                        ,"LincsFurs/17.jpg"
-                        ,"LincsFurs/18.jpg"
-                        ,"LincsFurs/19.jpg"
-                        ,"LincsFurs/20.jpg"
-                      
+                          /* Ad Time */,"LincsFurs/ark.jpg"                          
 
-                        /* Walk Soon Warning - Check Time - Needs to be at end of array!*/ 
-                        ,"LincsFurs/walkreminder.jpg"
-                        ]
 
-      setInterval(changeImage, 5000);
+
+                          ,"LincsFurs/9.jpg"
+                          ,"LincsFurs/10.jpg"
+
+                          /* Photos Link Break */
+                          ,"LincsFurs/photos.jpg"
+
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/11.jpg"
+                          ,"LincsFurs/12.jpg"
+                          ,"LincsFurs/13.jpg"
+
+                          /* Ad Time */,"LincsFurs/rad2.jpg"                          
+
+                          ,"LincsFurs/14.jpg"
+                          ,"LincsFurs/15.jpg"
+
+                          /*Insert Break here */
+                          ,"LincsFurs/socials.jpg"
+
+                          ,"LincsFurs/16.jpg"
+                          ,"LincsFurs/17.jpg"
+                          ,"LincsFurs/18.jpg"
+
+
+                          ,"LincsFurs/19.jpg"
+                          ,"LincsFurs/20.jpg"
+
+
+                          /* Walk Soon Warning - Check Time - Needs to be at end of array!*/ 
+                          ,"LincsFurs/walkreminder.jpg"
+                          ]
+
+      setInterval(changeImage, 10000);
         function changeImage() {   
           
           i = Math.floor((i + 1) % p /* Set to array Number! */);
           console.log(i);
+          console.log(p);
           document.body.style.backgroundImage = "url('"+backgroundImg[i]+"')";
+          /* NO WALK - COMMENTED OUT walkreminder();*/
           }
 
         function walkreminder()
@@ -86,11 +105,14 @@
           const hour = now.getHours();
           const minute = now.getMinutes();
 
-          if (hour === 14 && minute >= 5 && minute <= 30) {
-            p = 6
-          } else {
-            p = 5
-          }
+          if (hour === 14 && minute >= 01 && minute <= 30) 
+            {
+              p = 27; /* Image Count + 1 */
+            }
+          else 
+            {
+              p = 26; /* Image Count - Not Including Walk Image! */
+            }
         }
       }
         

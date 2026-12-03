@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<style>
+  body {
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: url(LincsFurs/schedule.jpg);
+    background-size: cover;
+  }
+  p {
+    font-family: "Comic Sans MS";
+    text-align: center;
+    align-self: center;
+    display: block;
+    color: purple;
+    font-size: 700%;
+    text-shadow: 2px 2px black;
+  }
+</style>
+
+<html>
+  <head>
+  </head>
+  <body>
+
+    <script>
+      var i = 0 
+      var p = 26 /* Image Count - Not Including Walk Image! */
+      
+      window.onload = function () {
+        // Array of Images
+        var backgroundImg=[/* Schedule of the Day */
+                          "LincsFurs/schedule.jpg"
+
+                          /* Dates and Info of Next Meet */ 
+
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/1.jpg"
+                          ,"LincsFurs/2.jpg"
+                          ,"LincsFurs/3.jpg"
+
+                          /* Ad Time */
+                          ,"LincsFurs/rad1.jpg"
+
+                          ,"LincsFurs/4.jpg"
+                          ,"LincsFurs/5.jpg"
+
+                          /* Rules Break */
+                          ,"LincsFurs/info.jpg"
+
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/6.jpg"
+                          ,"LincsFurs/7.jpg"
+                          ,"LincsFurs/8.jpg"
+
+
+                          /* Ad Time */,"LincsFurs/ark.jpg"                          
+
+
+
+                          ,"LincsFurs/9.jpg"
+                          ,"LincsFurs/10.jpg"
+
+                          /* Photos Link Break */
+                          ,"LincsFurs/photos.jpg"
+
+                          /* LincsFurs Over The Year */
+                          ,"LincsFurs/11.jpg"
+                          ,"LincsFurs/12.jpg"
+                          ,"LincsFurs/13.jpg"
+
+                          /* Ad Time */,"LincsFurs/rad2.jpg"                          
+
+                          ,"LincsFurs/14.jpg"
+                          ,"LincsFurs/15.jpg"
+
+                          /*Insert Break here */
+                          ,"LincsFurs/socials.jpg"
+
+                          ,"LincsFurs/16.jpg"
+                          ,"LincsFurs/17.jpg"
+                          ,"LincsFurs/18.jpg"
+
+
+                          ,"LincsFurs/19.jpg"
+                          ,"LincsFurs/20.jpg"
+
+
+                          /* Walk Soon Warning - Check Time - Needs to be at end of array!*/ 
+                          ,"LincsFurs/walkreminder.jpg"
+                          ]
+
+      setInterval(changeImage, 1000);
+        function changeImage() {   
+          
+          i = Math.floor((i + 1) % p /* Set to array Number! */);
+          console.log(i);
+          console.log(p);
+          document.body.style.backgroundImage = "url('"+backgroundImg[i]+"')";
+          /* NO WALK - COMMENTED OUT walkreminder();*/
+          }
+
+        function walkreminder()
+        {
+          const now = new Date();
+          const hour = now.getHours();
+          const minute = now.getMinutes();
+
+          if (hour === 14 && minute >= 01 && minute <= 30) 
+            {
+              p = 27; /* Image Count + 1 */
+            }
+          else 
+            {
+              p = 26; /* Image Count - Not Including Walk Image! */
+            }
+        }
+      }
+        
+    </script>
+  </body>
+</html>
