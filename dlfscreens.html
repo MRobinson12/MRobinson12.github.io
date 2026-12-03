@@ -24,7 +24,7 @@
 
     <script>
       var i = 0 
-      var p = 26 /* Image Count - Not Including Walk Image! */
+      var p = 28 /* Image Count - Not Including Walk Image! */
       
       window.onload = function () {
         // Array of Images
@@ -80,6 +80,7 @@
                           ,"LincsFurs/17.jpg"
                           ,"LincsFurs/18.jpg"
 
+                          /* Ad Time */,"LincsFurs/tad.jpg"        
 
                           ,"LincsFurs/19.jpg"
                           ,"LincsFurs/20.jpg"
@@ -89,7 +90,7 @@
                           ,"LincsFurs/walkreminder.jpg"
                           ]
 
-      setInterval(changeImage, 1000);
+      setInterval(changeImage, 2000);
         function changeImage() {   
           
           i = Math.floor((i + 1) % p /* Set to array Number! */);
@@ -107,11 +108,11 @@
 
           if (hour === 14 && minute >= 01 && minute <= 30) 
             {
-              p = 27; /* Image Count + 1 */
+              p = 29; /* Image Count + 1 */
             }
           else 
             {
-              p = 26; /* Image Count - Not Including Walk Image! */
+              p = 28; /* Image Count - Not Including Walk Image! */
             }
         }
       }
